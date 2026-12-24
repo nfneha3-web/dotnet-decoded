@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+TestResults/
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets: never commit these
+.env
+*.pfx
+*.pem
+secrets.json
+appsettings.*.local.json

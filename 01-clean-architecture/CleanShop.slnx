@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Before/Before.csproj" />
+  <Project Path="CleanShop.Api/CleanShop.Api.csproj" />
+  <Project Path="CleanShop.Application/CleanShop.Application.csproj" />
+  <Project Path="CleanShop.Domain/CleanShop.Domain.csproj" />
+  <Project Path="CleanShop.Infrastructure/CleanShop.Infrastructure.csproj" />
+  <Project Path="CleanShop.Tests/CleanShop.Tests.csproj" />
+</Solution>

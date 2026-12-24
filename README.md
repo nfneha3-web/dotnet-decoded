@@ -1,0 +1,22 @@
+# DotNet Decoded: video code
+
+The code from the DotNet Decoded YouTube channel. Real-world .NET, explained visually. Each folder is a separate solution that belongs to one video.
+
+| Folder | Topic | Video |
+|---|---|---|
+| [01-clean-architecture](01-clean-architecture) | Clean Architecture: swap the database by changing one line | Coming soon |
+| [02-jwt](02-jwt) | What is inside a JWT, and what happens when you change it | Coming soon |
+
+## Run a demo
+
+You need the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0). Clone the repository to a short path such as `C:\code`, open a demo folder, and follow its README. To run the tests, use `dotnet test` in that folder.
+
+The `demo.ps1` scripts need Windows. The APIs and tests also run on macOS and Linux.
+
+## Good to know
+
+- This is teaching code. It is kept small on purpose, and it is not ready for production.
+- Found a mistake? Please open an issue.
+- The code is free to use under the [MIT License](LICENSE).
+
+This is an independent channel, not affiliated with Microsoft.

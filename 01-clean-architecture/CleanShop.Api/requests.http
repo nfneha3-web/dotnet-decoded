@@ -1,0 +1,17 @@
+@host = http://localhost:5100
+
+### 1. Place an order
+# @name create
+POST {{host}}/orders
+Content-Type: application/json
+
+{ "customerEmail": "sam@example.com", "total": 49.99 }
+
+### 2. Look at it
+GET {{host}}/orders/{{create.response.body.$.id}}
+
+### 3. Ship it
+POST {{host}}/orders/{{create.response.body.$.id}}/ship
+
+### 4. Try to cancel it (expect 422)
+POST {{host}}/orders/{{create.response.body.$.id}}/cancel

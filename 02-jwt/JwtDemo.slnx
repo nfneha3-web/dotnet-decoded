@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JwtDemo.Api/JwtDemo.Api.csproj" />
+  <Project Path="JwtDemo.Tests/JwtDemo.Tests.csproj" />
+  <Project Path="JwtTool/JwtTool.csproj" />
+</Solution>
