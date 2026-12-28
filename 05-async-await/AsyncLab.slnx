@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AsyncLab.Tests/AsyncLab.Tests.csproj" />
+  <Project Path="AsyncLab/AsyncLab.csproj" />
+</Solution>
