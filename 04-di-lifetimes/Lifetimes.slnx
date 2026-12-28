@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Lifetimes.Tests/Lifetimes.Tests.csproj" />
+  <Project Path="Lifetimes/Lifetimes.csproj" />
+</Solution>

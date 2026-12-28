@@ -6,7 +6,8 @@ The code from the DotNet Decoded YouTube channel. Real-world .NET, explained vis
 |---|---|---|
 | [01-clean-architecture](01-clean-architecture) | Clean Architecture: swap the database by changing one line | [Watch](https://youtu.be/vUCU0SnzfaM) |
 | [02-jwt](02-jwt) | What is inside a JWT, and what happens when you change it | [Watch](https://youtu.be/ZlbuC1k8Mn4) |
-| [03-ef-core-vs-dapper](03-ef-core-vs-dapper) | EF Core vs Dapper, measured with BenchmarkDotNet | Coming soon |
+| [03-ef-core-vs-dapper](03-ef-core-vs-dapper) | EF Core vs Dapper, measured with BenchmarkDotNet | [Watch](https://youtu.be/IwsOtXoxtpY) |
+| [04-di-lifetimes](04-di-lifetimes) | Singleton, scoped or transient, and the bug that shows the wrong user | Coming soon |
 
 ## Run a demo
 
