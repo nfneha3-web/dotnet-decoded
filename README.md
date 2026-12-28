@@ -4,8 +4,9 @@ The code from the DotNet Decoded YouTube channel. Real-world .NET, explained vis
 
 | Folder | Topic | Video |
 |---|---|---|
-| [01-clean-architecture](01-clean-architecture) | Clean Architecture: swap the database by changing one line | Coming soon |
-| [02-jwt](02-jwt) | What is inside a JWT, and what happens when you change it | Coming soon |
+| [01-clean-architecture](01-clean-architecture) | Clean Architecture: swap the database by changing one line | [Watch](https://youtu.be/vUCU0SnzfaM) |
+| [02-jwt](02-jwt) | What is inside a JWT, and what happens when you change it | [Watch](https://youtu.be/ZlbuC1k8Mn4) |
+| [03-ef-core-vs-dapper](03-ef-core-vs-dapper) | EF Core vs Dapper, measured with BenchmarkDotNet | Coming soon |
 
 ## Run a demo
 
